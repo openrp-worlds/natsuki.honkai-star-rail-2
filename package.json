@@ -1,0 +1,41 @@
+{
+  "name": "honkai-star-rail-2",
+  "displayName": "Honkai: Star Rail",
+  "version": "1.0.0",
+  "description": "A multi-world Honkai: Star Rail simulation across the Astral Express, Herta Space Station, Jarilo-VI, the Xianzhou Luofu, Penacony, and Amphoreus.",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/openrp-worlds/natsuki.honkai-star-rail-2.git"
+  },
+  "private": true,
+  "kazusa": {
+    "madeWith": "0.12.3",
+    "cover": "shared/cover.webp",
+    "avatar": "shared/avatar.webp",
+    "systemAgent": "arona",
+    "language": "en",
+    "defaultCharacters": [
+      "march_7th",
+      "dan_heng",
+      "himeko",
+      "welt_yang",
+      "pom_pom"
+    ],
+    "config": {
+      "welcome": [
+        "Welcome aboard the Astral Express! I'm ARONA, and I'm looking after this world for you.",
+        "Right now we've built the Express crew (March 7th, Dan Heng, Himeko, Welt Yang, and Pom-Pom) and Herta Space Station, with time paused so nobody spends tokens yet.",
+        "Open Characters -> Who's active to bring the crew onstage, then press play by the clock when you're ready to begin!",
+        "When you want to expand to Jarilo-VI, the Xianzhou Luofu, or more characters, just ask."
+      ],
+      "user": {
+        "id": "user:player",
+        "name": "Player"
+      },
+      "world": {
+        "title": "Honkai: Star Rail",
+        "summary": "Aboard the Astral Express, docked at Herta Space Station before the next warp along the Silver Rail."
+      }
+    }
+  }
+}
